@@ -12,7 +12,9 @@ Key Challenges: 1 Passive Sensing 2)Privacy-Preserving 3)Reliable Detection.
 4. using the mic for analyzing voice
 
 **SYSTEM**
+
 1.PRIVACY-ISOLATION ZONE IN SMARTPHONE - To extract non-speech sounds from speech sounds, MobileNet is used. 
+
 2.PD DETECTOR
 
 2.1 _Data Representation to Augment Features_ - Since, non-speech body sounds are soft, low, and non-stationary, thus FFT cannot represent its time-domain features. So, divide the non-speech body sounds into several segments(200ms each and overlapping with 50%) and assuming the signal in each segment is stationary. Then, apply the Kaiser window function to maximize the magnitude resolution and the frequency resolution. Then, perform the operation of the FFT for each segment. Finally, all segments are formed into an image. (x-axis - time, y-axis - frequency and z-axis - amplitude of a particular frequency at a specific time).
